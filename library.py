@@ -1,0 +1,31 @@
+from tkinter import*
+from tkinter.ttk import*
+from tkinter.filedialog import*
+window= Tk()
+window.title("City Library")
+window.geometry("700x600")
+lists= Listbox(window,width=70)
+title= Label(window,text="City Library Management",font="Arial 20 bold")
+book= Label(window,text="Book Title:")
+titleb= Entry(window)
+author= Label(window,text="Author:")
+authorb= Entry(window)
+code= Label(window,text="ISBN Code:")
+codeb= Entry(window)
+add= Button(window,text="Add Book")
+issue= Button(window,text="Issue Book")
+returnn= Button(window,text="Return Book")
+title.place(x=100,y=10)
+book.place(x=130,y=70)
+titleb.place(x=200,y=70)
+author.place(x=130,y=100)
+authorb.place(x=200,y=100)
+code.place(x=130,y=130)
+codeb.place(x=200,y=130)
+add.place(x=10,y=170)
+issue.place(x=100,y=170)
+returnn.place(x=190,y=170)
+lists.place(x=50,y=220)
+
+
+window.mainloop()
